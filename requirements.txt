@@ -1,0 +1,14 @@
+# Campus Vision AI - Core Dependencies
+torch>=2.6.0,<2.16.0
+torchvision>=0.21.0,<0.29.2
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+mediapipe>=0.10.14
+streamlit>=1.38.0
+plotly>=5.24.0
+numpy>=1.26.0
+pandas>=2.2.0
+lap>=0.5.12
+psutil>=5.9.0
+pytest>=8.0.0
+
